@@ -125,7 +125,7 @@ export const tourDates = [
     displayDate: "06 NOV",
     city: " QUITO, EC",
     venue: "PLAZA DE TOROS",
-    status: "newBuy",
+    status: "soldOut",
     url: "https://www.buenplan.com.ec/event/gondwana-y-cultura-profetica-2026"
   }
   ,

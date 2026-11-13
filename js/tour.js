@@ -1,4 +1,4 @@
-import { tourDates } from "./tour-dates.js?v=1.0.18";
+import { tourDates } from "./tour-dates.js?v=1.0.19";
 
 const tourList = document.querySelector("#tourList");
 
