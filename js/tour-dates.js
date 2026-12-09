@@ -134,7 +134,7 @@ export const tourDates = [
     displayDate: "05 DEC",
     city: "CARACAS, VE",
     venue: "UNIVERSIDAD SIMÓN BOLÍVAR",
-    status: "newBuy",
+    status: "soldOut",
     url: "https://cusica.com/pages/cusica-fest"
   }
 ];
